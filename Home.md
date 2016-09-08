@@ -1,1 +1,1 @@
-Welcome to the dired-launch wiki!
+to the dired-launch wiki!
